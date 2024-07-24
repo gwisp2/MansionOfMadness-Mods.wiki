@@ -1,6 +1,6 @@
 # My mods
 
-[Voice4mom](https://github.com/gwisp2/voice4mom-doc/releases): voices all the texts in the game, transmitting them to the server and downloading the necessary audio files.  
+[Voice4mom](https://github.com/gwisp2/voice4mom-doc/releases): voices all the texts in the game, transmitting them to the server and downloading the necessary audio files. Note: only english and russian languages are supported now.  
 [Puzzleskip](https://github.com/gwisp2/Puzzleskip/releases): allows players to skip puzzles.  
 
 ## Installation
@@ -18,4 +18,4 @@
 
 ### Step 3. Launching the game
 
-Start the game and begin the scenario. If everything was done correctly, all text messages will be voiced. If something is not working, check `BepInEx/LogOutput.log` for additional information.
+Start the game and begin the scenario. If you have installed Voice4mom, all text messages will be voiced. If you have installed Puzzleskip, the puzzle can be skipped by holding the right mouse button for 3 seconds while solving the puzzle. If something is not working, check `BepInEx/LogOutput.log` for additional information.

@@ -2,6 +2,7 @@
 
 [Voice4mom](https://github.com/gwisp2/voice4mom-doc/releases): voices all the texts in the game, transmitting them to the server and downloading the necessary audio files. Note: only english and russian languages are supported now.  
 [Puzzleskip](https://github.com/gwisp2/Puzzleskip/releases): allows players to skip puzzles.  
+[InvestigatorUnlocker](https://github.com/gwisp2/InvestigatorUnlocker/releases): allows to select investigators from boardgame extensions that you don't own. Useful if you have printed some investigator cards.
 
 ## Installation
 

@@ -1,6 +1,6 @@
 # My mods
 
-[Voice4mom](https://github.com/gwisp2/voice4mom-doc/releases): voices all the texts in the game, transmitting them to the server and downloading the necessary audio files. Note: only english and russian languages are supported now.  
+[Voice4mom](https://github.com/gwisp2/voice4mom-doc/releases): voices all the texts in the game, transmitting them to the server and downloading the necessary audio files. Note: only english and russian languages are supported now. **Requires CultistToolbox to be installed.**  
 [CultistToolbox](https://github.com/gwisp2/CultistToolbox/releases): different tweaks to make the game more convenient
 
 

@@ -1,7 +1,7 @@
 # Мои моды
 
-[Voice4mom](https://github.com/gwisp2/voice4mom-doc/releases): озвучивает все тексты в игре, передавая их на сервер и загружая необходимые аудиофайлы.  
-[Puzzleskip](https://github.com/gwisp2/Puzzleskip/releases): позволяет игрокам пропускать головоломки.  
+[Voice4mom](https://github.com/gwisp2/voice4mom-doc/releases): озвучивает все тексты в игре, передавая их на сервер и загружая необходимые аудиофайлы
+[CultistToolbox](https://github.com/gwisp2/CultistToolbox/releases): различные инструменты для удобства и для читерства
 
 ## Установка
 
